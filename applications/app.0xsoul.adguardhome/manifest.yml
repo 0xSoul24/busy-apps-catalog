@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/0xSoul24/adguardhome-busybar.git
-    commit_sha: b47681c22e2f8cf724ecbd53815343c161138beb  # 0.1.0
+    commit_sha: 6892ab2952f2450f3ada95e4147c507fd1649ce3  # 0.1.0
 
 category: smart-home
 
@@ -21,3 +21,7 @@ screenshots:
   - screenshots/5.png
   - screenshots/6.png
   - screenshots/7.png
+  - screenshots/8.png
+  - screenshots/9.png
+  - screenshots/10.png
+  - screenshots/11.png
