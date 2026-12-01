@@ -1,0 +1,25 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/0x25b3/BrushBar.git
+    commit_sha: a4a47f332fa4f7a749b06054e5de0876d77b73ae  # 1.0.0
+category: productivity
+short_description: "Two-minute toothbrush timer for the family: a mouth chart, streaks, a tooth tracker and eight themes."
+description: "@CATALOG.md"
+changelog: "First release: a two-minute brushing timer with a chart of the mouth, up to four profiles with streaks, a tooth tracker for children (baby teeth and six-year molars), and eight themes to switch with the wheel while brushing: Pearly white, Toy blocks, Princess, Pirate, Golden grills, Piano, Flower garden and Christmas."
+screenshots:
+  - screenshots/front-1.png
+  - screenshots/front-9.png
+  - screenshots/front-5.png
+  - screenshots/front-3.png
+  - screenshots/front-2.png
+  - screenshots/front-4.png
+  - screenshots/front-10.png
+  - screenshots/front-6.png
+  - screenshots/front-7.png
+  - screenshots/front-8.png
+back_screenshots:
+  - screenshots/back-1.png
+  - screenshots/back-2.png
+  - screenshots/back-3.png
+  - screenshots/back-4.png
