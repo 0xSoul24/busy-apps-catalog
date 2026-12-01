@@ -1,0 +1,17 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/dmitry-buykin/busybar-apps.git
+    commit_sha: d500dd39a59eb67e2a766940e9ffbed35b38ce20
+    subdir: iron
+category: utilities
+short_description: Keep your head in the workout with a gym clock for sets, rests and intervals that you can read from
+  across the room.
+description: '@catalog.md'
+changelog: First release with nine programs including 5x5, supersets, EMOM, Tabata and AMRAP, set and round marking
+  with undo, rests adjustable in 15-second steps, and optional sound and light cues.
+screenshots:
+- screenshots/work-front.png
+- screenshots/rest-front.png
+back_screenshots:
+- screenshots/rest-back.png
