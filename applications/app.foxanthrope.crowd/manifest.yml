@@ -1,0 +1,26 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/Foxanthrope/crowd.git
+    commit_sha: 9a1c7306de7ce2bb97a4223d27fd03603fb71f5d
+category: social
+short_description: "Live polls, a quiz with a leaderboard and a moderated message wall: guests scan the QR code and play from their phones."
+description: "@CATALOG.md"
+changelog: "Accents are kept: names, questions, answers, wall messages and the event name show as typed (Léa, Molière, Félicitations !), drawn with the app's own pixel font; long answers slide by. The phones' page keeps accents too."
+screenshots:
+  - screenshots/front-lobby.png
+  - screenshots/front-host.png
+  - screenshots/front-host-connected.png
+  - screenshots/front-quiz-live.png
+  - screenshots/front-quiz-answer.png
+  - screenshots/front-leaderboard.png
+  - screenshots/front-wall-queue.png
+  - screenshots/front-wall-message.png
+back_screenshots:
+  - screenshots/back-lobby.png
+  - screenshots/back-host.png
+  - screenshots/back-host-connected.png
+  - screenshots/back-quiz-live.png
+  - screenshots/back-quiz-answer.png
+  - screenshots/back-leaderboard.png
+  - screenshots/back-wall-message.png
