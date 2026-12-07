@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/0xSoul24/football-match-tracker.git
-    commit_sha: a72f052a7ff4da2d1b2cd469657f2e15ef6b1a3f  # 1.0.0
+    commit_sha: cc98b38bc9ab6a23a5c0455d50ab4f3dc8b9f12f  # 1.0.0
 
 category: info-feeds
 
